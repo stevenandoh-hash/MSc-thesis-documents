@@ -1,0 +1,38 @@
+case_id,t1_compat,t2_security,o1_tms,o2_training,o3_comm,o4_bpr,e1_vendor,e2_comp_press,outcome,evidence
+Barbieri_1,2,3,1,2,2,1,3,4,0,Low process definition; semi-structured interviews revealed poor management
+Barbieri_2,3,4,2,1,3,2,4,3,0,Minimal IS knowledge despite moderate vendor support
+Barbieri_3,2,2,1,1,1,2,2,5,0,Security/accessibility low despite high competitiveness
+Barbieri_4,4,4,4,3,4,3,5,4,1,Best practices + relative advantage success
+Barbieri_5,3,5,3,4,3,4,4,3,1,Strong security + process definition
+Barbieri_6,1,3,2,2,1,1,3,4,0,Poor flexibility/comms in competitive context
+Barbieri_7,4,5,5,4,5,4,5,4,1,High TMS + NVivo-identified best practices
+Barbieri_8,2,2,1,1,2,1,1,3,0,Security concerns dominant in interviews
+Barbieri_9,3,3,3,3,4,3,3,5,1,Competitiveness drove adoption via interviews
+Barbieri_10,2,1,2,2,2,2,2,4,0,Low accessibility/flexibility
+Barbieri_11,5,4,4,5,4,5,4,3,1,Process definition success (new CSF)
+Barbieri_12,3,3,2,3,3,2,4,2,0,"Moderate factors, no strong best practices"
+Susanto_1,2,2,1,1,2,1,2,3,0,"Training inadequacy (42% failures), weak communication channels"
+Susanto_2,3,3,2,2,2,2,3,4,0,Vendor dependency without proper training led to adoption failure
+Susanto_3,3,4,3,3,3,3,4,4,1,Moderate CSF coverage enabled adoption success
+Susanto_4,4,4,4,4,4,4,5,5,1,High TMS + vendor support drove successful implementation
+Susanto_5,2,3,2,2,2,1,2,3,0,Weak communication and training observed in case study
+Susanto_6,4,5,4,4,4,4,5,4,1,Comprehensive adoption plan with top management support
+Susanto_7,3,3,2,2,2,2,3,3,0,Insufficient internal IT knowledge and security concerns
+Susanto_8,3,4,3,3,3,3,4,4,1,Partial CSFs met; adoption success achieved
+Susanto_9,2,2,1,1,2,1,2,3,0,Low TMS and poor vendor communication hindered adoption
+Susanto_10,4,5,5,4,5,4,5,5,1,"Strong TMS, process definition and vendor support"
+Susanto_11,3,3,2,2,2,2,3,3,0,Limited internal expertise + weak vendor engagement
+Susanto_12,4,4,4,4,4,4,4,4,1,Moderate adoption success due to multiple CSFs met
+Susanto_13,2,2,1,1,2,1,2,3,0,Weak training and poor change management led to failure
+Susanto_14,4,5,4,4,4,4,5,5,1,High TMS + strong vendor support drove adoption
+Susanto_15,3,3,2,2,2,2,3,3,0,Security issues and lack of TMS hindered implementation
+Nguyen_1,3,4,1,1,2,2,2,3,0,Insufficient management support; SMEs struggled to adopt ERP
+Nguyen_2,4,4,3,4,3,4,4,4,1,Strong vendor engagement and top management support ensured adoption
+Nguyen_3,2,3,2,2,1,2,3,3,0,Security concerns and weak communication delayed implementation
+Nguyen_4,4,5,4,4,4,4,5,4,1,Comprehensive training + vendor support led to successful adoption
+Nguyen_5,3,3,3,3,3,3,3,3,1,Moderate adoption success due to partial CSF coverage
+Ahmed_1,2,2,1,1,2,1,2,3,0,Training inadequacy + weak management support caused failure
+Ahmed_2,3,3,2,3,3,3,3,4,1,Strong vendor support helped SMEs overcome internal resistance
+Ahmed_3,2,2,1,2,1,1,2,3,0,Low TMS and poor communication led to implementation failure
+Ahmed_4,4,4,4,4,4,4,4,4,1,Comprehensive adoption plan + top management support ensured success
+Ahmed_5,3,3,3,3,3,3,3,3,1,Partial CSF coverage enabled moderate adoption success
